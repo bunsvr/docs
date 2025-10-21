@@ -40,7 +40,7 @@ Once the setup is complete, configure the entry point of your application.
    // Define and export your routes
    export default routes()
        .get('/', () => text('Welcome to Stric!'))
-       .post('/json', ctx => ctx.json().then(json));
+       .post('/json', ctx => ctx.req.json().then(json));
    ```
 
    These route handlers will be automatically recognized and registered by Stric at runtime.
